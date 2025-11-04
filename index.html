@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Kartu Undangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Generator Kartu Undangan</h1>
+  </header>
+
+  <main>
+    <form id="form-generator">
+      <label for="event-name">Nama Acara:</label>
+      <input type="text" id="event-name" placeholder="Contoh: Ulang Tahun Maria" />
+
+      <label for="event-date">Tanggal Acara:</label>
+      <input type="date" id="event-date" />
+
+      <label for="event-location">Lokasi:</label>
+      <input type="text" id="event-location" placeholder="Contoh: Cafe Bajawa, Depok" />
+
+      <label for="event-message">Pesan Tambahan:</label>
+      <input type="text" id="event-message" placeholder="Tuliskan pesan singkat..."></input>
+    </form>
+
+    <section id="preview-card">
+      <h2 id="preview-title">[Nama Acara]</h2>
+      <p id="preview-date">[Tanggal]</p>
+      <p id="preview-location">[Lokasi]</p>
+      <p id="preview-message">[Pesan akan muncul di sini]</p>
+    </section>
+  </main>
+
+  <footer>
+    <p> Ditunggu Kedatangannya Guysss</p>
+    <p> Kartu Undangan by Maria Natalia Alyssa Beli</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
